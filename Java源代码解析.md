@@ -16,8 +16,8 @@ Java源代码解析插件：pfr.plugins.parsers.javacode.PfrPluginForJavaCode
 -------------------------
 
 Java源代码解析插件定义了如下类型的实体与关联：
-实体：CLASS, INTERFACE, METHOD, FIELD.
-关联：EXTEND, IMPLEMENT, THROW, PARAM, RT, HAVE_METHOD, HAVE_FIELD, CALL_METHOD, CALL_FIELD, TYPE, VARIABLE.
+- 实体：CLASS, INTERFACE, METHOD, FIELD.
+- 关联：EXTEND, IMPLEMENT, THROW, PARAM, RT, HAVE_METHOD, HAVE_FIELD, CALL_METHOD, CALL_FIELD, TYPE, VARIABLE.
 
 ### CLASS实体
 一个CLASS实体代表Java源代码文件中的一个类，包含如下属性：
