@@ -91,7 +91,7 @@ SnowGraph以Java语言编写，在Eclipse中进行开发，通过Maven进行依�
 
 下图是这个知识图谱中的一个子图：
 
-![image](https://github.com/linzeqipku/SnowGraph/blob/master/pic/graph-example.png?raw=true)
+![image](https://github.com/linzeqipku/SnowGraph/blob/master/imgs/graph-example.png?raw=true)
 
 各种不同的数据解析与知识提炼的结果，以“结点-边-属性”这样统一的图结构进行表示与汇聚。
 研究者可以使用neo4j图数据库系统提供的各种访问方式来对知识图谱进行查询：
