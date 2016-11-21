@@ -44,4 +44,4 @@ Java源代码解析插件定义了如下类型的实体与关联：
 一个METHOD实体代表Java源代码文件中的一个方法，包含如下属性：
 - METHOD_NAME：方法名字，如“add”；
 - METHOD_BELONGTO：方法所属的类/接口的全名；
-- METHOD_PARAMS：方法声明中的参数字符串，如“String a, List<Integer> b”；
+- METHOD_PARAMS：方法声明中的参数字符串，如“String a, List*<Integer*> b”；
