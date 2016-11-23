@@ -51,3 +51,7 @@ COMMENT实体
 - COMMENT_TEXT：评论正文；
 - COMMENT_CREATION_DATE：评论的创建时间，例如“2009-01-07T15:18:38.573”；
 - COMMENT_USER_ID：评论者的编号。
+
+USER实体
+--------------------------------
+一个USER实体代表
