@@ -22,7 +22,7 @@ StackOverflow解析插件定义了如下类型的实体与关联：
 QUESTION实体
 -------------------------------
 一个QUESTION实体代表StackOverflow中的一个问题，包含如下属性：
-- QUESTION_ID：字符串，表示问题的唯一编号，由数字组成，可以用http://stackoverflow.com/questions/{QUESTION_ID}/来访问该问题；
+- QUESTION_ID：字符串，表示问题的唯一编号，由数字组成，可以用 http://stackoverflow.com/questions/{QUESTION_ID}/ 来访问该问题；
 - QUESTION_CREATION_DATE：问题的创建时间，例如“2009-01-07T15:18:38.573”；
 - QUESTION_SCORE：问题的得分（被点赞的次数），一个自然数；
 - QUESTION_VIEW_COUNT：问题被浏览过的次数；
