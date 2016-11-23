@@ -29,7 +29,7 @@ QUESTION实体
 - QUESTION_BODY：问题正文，html格式；
 - QUESTION_OWNER_USER_ID：提问者的编号；
 - QUESTION_TITLE：问题的标题；
-- QUESTION_TAGS：问题的标签，例如"&ltjava&gt&ltms-word&gt&ltapache-poi&gt"。
+- QUESTION_TAGS：问题的标签，例如"&lt;java&gt;&lt;ms-word&gt;&lt;apache-poi&gt;"。
 
 ANSWER实体
 --------------------------------
